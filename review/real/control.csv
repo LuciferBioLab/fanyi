@@ -1,0 +1,7 @@
+"task","v","records","first","last","calls","elapsed_s"
+"state","After",50,1711,1760,50,4.805
+"region","After",50,1761,1810,50,3.931
+"character_region","After",50,1811,1814,4,0.246
+"state","Before",50,1816,1865,50,4.65
+"region","Before",50,1866,1915,50,4.156
+"character_region","Before",50,1916,1965,50,3.915
